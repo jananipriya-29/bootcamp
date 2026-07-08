@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>webpage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="container">
+      <h3>Student profile</h3>
+      <a href="Home">Home</a>
+      <a href="home">About</a>
+      <a href="home">Contact</a>
+      <a href="home">Education</a>
+      <a href="home">Skill</a>
+    </div>
+     <div id="about">
+       <div id=intro">
+       <p>I'm Trainer working in Kgcas</p>
+       <button type=:"submit">Download Resume</button>
+     </div>
+     <div id="image">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQprONnu3GjpJQO0htZjN0N4plQVtgVf2mVGF2-RigHB88Lqa76JjsMJQg&s=10" alt="student"
+      </div>
+     <div id="Contactinfo">
+       <h3>Contact Details</h3>
+       <input type="text"placeholder="enter your name"><br /><br />
+       <input type="number"placeholder="enter your number"><br /><br />
+       <input type="submit"placeholder="background:blue;colour:white;border:none;">
+     </div>
+  </body>
+</html>
